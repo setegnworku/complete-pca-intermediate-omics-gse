@@ -1,0 +1,13 @@
+p,replicate,seed,role_original_features,role_complete_pca
+500,1,1,timed,timed
+500,2,2,acc,acc
+500,3,3,acc,acc
+1000,1,1,timed,timed
+1000,2,2,acc,acc
+1000,3,3,acc,acc
+1500,1,1,timed,timed
+1500,2,2,acc,acc
+1500,3,3,acc,acc
+2000,1,1,timed,timed
+2000,2,2,acc,acc
+2000,3,3,acc,acc

@@ -1,0 +1,25 @@
+p,seed,representation,chain,role,status,jobid,node,cpu_model,cpus,jwas_exit,wall_sec,peak_rss_kB,load_lines,load_lines_other_jobs
+500,1,full,5000,timed,finished,212780,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5591.0,13405716.0,19.0,0.0
+500,1,pca100,5000,timed,finished,212781,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5579.0,13376304.0,19.0,0.0
+500,2,full,5000,acc,finished,212330,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5703.0,13381680.0,,
+500,2,pca100,5000,acc,finished,212332,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5866.0,13383704.0,,
+500,3,full,5000,acc,finished,212331,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5885.0,13343540.0,,
+500,3,pca100,5000,acc,finished,212333,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5952.0,13343088.0,,
+1000,1,full,5000,timed,finished,212782,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,20568.0,41485868.0,69.0,0.0
+1000,1,pca100,5000,timed,finished,212783,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5614.0,13400952.0,19.0,0.0
+1000,2,full,5000,acc,finished,212328,compute07,AMD EPYC 7262 8-Core Processor,4,0.0,14816.0,84870312.0,,
+1000,2,pca100,5000,acc,finished,212334,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5931.0,13388408.0,,
+1000,3,full,5000,acc,finished,212329,compute07,AMD EPYC 7262 8-Core Processor,4,0.0,14762.0,84901604.0,,
+1000,3,pca100,5000,acc,finished,212335,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5791.0,13383688.0,,
+1500,1,full,5000,timed,finished,212784,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,45051.0,90240724.0,150.0,0.0
+1500,1,pca100,5000,timed,finished,212785,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5576.0,13344012.0,19.0,0.0
+1500,2,full,5000,acc,finished,212326,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,49535.0,90253584.0,,
+1500,2,pca100,5000,acc,finished,212336,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5602.0,13380628.0,,
+1500,3,full,5000,acc,finished,212327,compute07,AMD EPYC 7262 8-Core Processor,4,0.0,31957.0,134471384.0,,
+1500,3,pca100,5000,acc,finished,212337,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5618.0,13340680.0,,
+2000,1,full,5000,timed,finished,213694,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,82383.0,158602496.0,275.0,0.0
+2000,1,pca100,5000,timed,finished,213695,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5473.0,13383596.0,19.0,0.0
+2000,2,full,5000,acc,finished,213699,compute07,AMD EPYC 7262 8-Core Processor,4,0.0,53001.0,226655528.0,177.0,177.0
+2000,2,pca100,5000,acc,finished,212338,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5556.0,13392344.0,,
+2000,3,full,5000,acc,finished,213701,compute07,AMD EPYC 7262 8-Core Processor,4,0.0,54428.0,226655196.0,182.0,182.0
+2000,3,pca100,5000,acc,finished,212339,compute05,AMD EPYC 7451 24-Core Processor,4,0.0,5449.0,13396376.0,,

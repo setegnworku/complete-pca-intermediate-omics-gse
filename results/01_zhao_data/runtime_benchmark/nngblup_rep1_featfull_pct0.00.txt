@@ -1,0 +1,2 @@
+replicate,featureset,num_features,proportion,chain_length,accuracy_test,accuracy_all,elapsed_sec,n_missing,total_script_sec,node
+1,full,1200,0.00,5000,0.5760415492079342,0.8567012243032956,58817.53109407425,0,58867.37895488739,compute05

@@ -1,0 +1,10 @@
+# never commit: the manuscript, downloaded data, run outputs
+manuscript_final/
+work/
+*.rds
+logs/
+05_results/output/ebv_agreement/
+__pycache__/
+*.pyc
+.Rhistory
+.RData

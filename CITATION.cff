@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below (submitted to Genetics Selection Evolution)."
+type: software
+title: "Code for: Complete principal component analysis preserves genomic prediction in linear models with intermediate omics features"
+authors:
+  - family-names: Alemu
+    given-names: Setegn Worku
+    affiliation: "International Livestock Research Institute (ILRI)"
+repository-code: "https://github.com/setegnworku/complete-pca-intermediate-omics-gse"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - genomic prediction
+  - intermediate omics
+  - principal component analysis
+  - NN-MM
+preferred-citation:
+  type: article
+  title: "Complete principal component analysis preserves genomic prediction in linear models with intermediate omics features"
+  authors:
+    - family-names: Alemu
+      given-names: Setegn Worku
+      affiliation: "International Livestock Research Institute (ILRI)"
+  journal: "Genetics Selection Evolution"
+  status: submitted
