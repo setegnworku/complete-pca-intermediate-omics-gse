@@ -210,6 +210,12 @@ cp = pops[pops.representation == "complete_pca"]
 chk("Methods", "complete PCA had 500 columns; four p x three replicates", "500; 12 populations",
     f"columns {cp.pca_columns.unique().tolist()}; {len(cp)} populations", (cp.pca_columns == 500).all() and len(cp) == 12,
     "results/02_simulation_p_gt_n/populations.csv", "prep_c3.R, run_prep.slurm")
+chk("Table 2; Table 2 legend", "complete PCA: 499 nonzero PCs plus one zero-variance column (all 12 populations)", "499 (+1)",
+    f"nonzero PCs {cp.nonzero_pcs.min()}-{cp.nonzero_pcs.max()}, columns {cp.pca_columns.min()}-{cp.pca_columns.max()}",
+    (cp.nonzero_pcs == 499).all() and (cp.pca_columns == 500).all() and len(cp) == 12,
+    "results/02_simulation_p_gt_n/populations.csv", "prep_c3.R, run_prep.slurm")
+same("Table 2", "Input (nodes) of the four complete PCA rows", "Complete PCA (499)", "; ".join(sorted(set(t2.iloc[[1, 3, 5, 7], 1]))),
+     "05_results/output/table2.csv", "make_table2.R")
 
 # ============================================================== Table 3 (barley)
 t3 = rd(O, "table3.csv", dtype=str, keep_default_na=False, encoding="utf-8")
