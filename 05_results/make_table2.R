@@ -17,7 +17,7 @@ for (p in c(500, 1000, 1500, 2000)) for (rep in c("full", "pca100")) {
   x <- t[t$p == p & t$representation == rep, ]; stopifnot(nrow(x) == 1)
   a <- ag[ag$scenario == paste0("p=", p) & ag$data_set == 1, ]; stopifnot(nrow(a) == 1)
   x$accuracy <- if (rep == "full") a$accuracy_A else a$accuracy_B
-  input <- if (rep == "full") sprintf("Original features (%d)", p) else "Complete PCA (499)"  # 499 nonzero PCs + 1 zero-variance column (populations.csv)
+  input <- if (rep == "full") sprintf("Original features (%d)", p) else "Complete PCA (500)"
   rows[[length(rows) + 1]] <- c(sprintf("%d / 500", p), input, f3(x$accuracy),
                                 if (rep == "full") "" else sprintf("%.4f", a$r_validation),
                                 sprintf("%.1f GiB", x$mem_gib), sprintf("%.1f h", x$time_h))
